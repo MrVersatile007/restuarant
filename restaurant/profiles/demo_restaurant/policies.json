@@ -1,0 +1,41 @@
+{
+  "restaurant_id": "demo_restaurant",
+  "ordering": {
+    "minimum_order_amount": 15.00,
+    "delivery_available": true,
+    "delivery_radius_miles": 5,
+    "delivery_fee": 3.99,
+    "free_delivery_above": 50.00,
+    "pickup_available": true,
+    "pickup_discount_percent": 0,
+    "estimated_delivery_time_minutes": 45,
+    "estimated_pickup_time_minutes": 20
+  },
+  "payment": {
+    "accepted_methods": ["credit_card", "debit_card", "cash", "apple_pay", "google_pay"],
+    "payment_on_delivery": true,
+    "payment_on_pickup": true
+  },
+  "cancellation": {
+    "free_cancellation_window_minutes": 5,
+    "cancellation_fee_after_window": 5.00,
+    "no_cancellation_after_preparation": true
+  },
+  "dietary": {
+    "kitchen_handles_nuts": true,
+    "gluten_free_kitchen": false,
+    "note": "We cannot guarantee a completely allergen-free environment. Please inform us of severe allergies."
+  },
+  "substitutions": {
+    "allowed": true,
+    "note": "We do our best to accommodate substitution requests. Some may carry a small surcharge."
+  },
+  "special_requests": {
+    "allowed": true,
+    "note": "Please mention any special requests and we will do our best to accommodate."
+  },
+  "reservations": {
+    "available": false,
+    "note": "We are a delivery and pickup only restaurant. No dine-in available."
+  }
+}

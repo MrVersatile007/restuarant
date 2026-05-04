@@ -1,0 +1,180 @@
+{
+  "restaurant_id": "demo_restaurant",
+  "last_updated": "2025-01-01",
+  "categories": [
+    {
+      "id": "appetizers",
+      "name": "Appetizers",
+      "items": [
+        {
+          "id": "app_001",
+          "name": "Bruschetta al Pomodoro",
+          "description": "Toasted bread with fresh tomatoes, garlic, basil and olive oil",
+          "price": 9.99,
+          "available": true,
+          "allergens": ["gluten"],
+          "tags": ["vegetarian", "vegan"]
+        },
+        {
+          "id": "app_002",
+          "name": "Calamari Fritti",
+          "description": "Crispy fried calamari served with marinara sauce",
+          "price": 13.99,
+          "available": true,
+          "allergens": ["gluten", "shellfish"],
+          "tags": []
+        },
+        {
+          "id": "app_003",
+          "name": "Caprese Salad",
+          "description": "Fresh mozzarella, tomatoes, basil drizzled with balsamic glaze",
+          "price": 11.99,
+          "available": true,
+          "allergens": ["dairy"],
+          "tags": ["vegetarian", "gluten-free"]
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "items": [
+        {
+          "id": "pasta_001",
+          "name": "Spaghetti Carbonara",
+          "description": "Spaghetti with pancetta, eggs, pecorino romano and black pepper",
+          "price": 18.99,
+          "available": true,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "tags": []
+        },
+        {
+          "id": "pasta_002",
+          "name": "Penne Arrabbiata",
+          "description": "Penne with spicy tomato sauce, garlic and fresh chili",
+          "price": 15.99,
+          "available": true,
+          "allergens": ["gluten"],
+          "tags": ["vegetarian", "vegan", "spicy"]
+        },
+        {
+          "id": "pasta_003",
+          "name": "Fettuccine Alfredo",
+          "description": "Fettuccine in rich creamy parmesan butter sauce",
+          "price": 16.99,
+          "available": true,
+          "allergens": ["gluten", "dairy"],
+          "tags": ["vegetarian"]
+        },
+        {
+          "id": "pasta_004",
+          "name": "Lasagne al Forno",
+          "description": "Layered pasta with beef bolognese, bechamel and mozzarella",
+          "price": 19.99,
+          "available": true,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "name": "Main Courses",
+      "items": [
+        {
+          "id": "main_001",
+          "name": "Pollo alla Parmigiana",
+          "description": "Breaded chicken breast with marinara sauce and melted mozzarella",
+          "price": 24.99,
+          "available": true,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "tags": []
+        },
+        {
+          "id": "main_002",
+          "name": "Branzino al Limone",
+          "description": "Grilled sea bass with lemon butter, capers and fresh herbs",
+          "price": 29.99,
+          "available": true,
+          "allergens": ["fish", "dairy"],
+          "tags": ["gluten-free"]
+        },
+        {
+          "id": "main_003",
+          "name": "Bistecca Fiorentina",
+          "description": "Grilled T-bone steak with rosemary, garlic and olive oil",
+          "price": 39.99,
+          "available": true,
+          "allergens": [],
+          "tags": ["gluten-free"]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "items": [
+        {
+          "id": "dessert_001",
+          "name": "Tiramisu",
+          "description": "Classic Italian dessert with mascarpone, espresso and ladyfingers",
+          "price": 8.99,
+          "available": true,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "tags": ["vegetarian"]
+        },
+        {
+          "id": "dessert_002",
+          "name": "Panna Cotta",
+          "description": "Silky vanilla panna cotta with mixed berry compote",
+          "price": 7.99,
+          "available": true,
+          "allergens": ["dairy"],
+          "tags": ["vegetarian", "gluten-free"]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Beverages",
+      "items": [
+        {
+          "id": "drink_001",
+          "name": "San Pellegrino Sparkling Water",
+          "description": "750ml bottle",
+          "price": 4.99,
+          "available": true,
+          "allergens": [],
+          "tags": ["vegan", "gluten-free"]
+        },
+        {
+          "id": "drink_002",
+          "name": "Fresh Lemonade",
+          "description": "Freshly squeezed lemonade with mint",
+          "price": 4.99,
+          "available": true,
+          "allergens": [],
+          "tags": ["vegan", "gluten-free"]
+        },
+        {
+          "id": "drink_003",
+          "name": "House Red Wine",
+          "description": "Glass of Chianti Classico",
+          "price": 10.99,
+          "available": true,
+          "allergens": ["sulphites"],
+          "tags": ["vegan", "gluten-free"]
+        },
+        {
+          "id": "drink_004",
+          "name": "Espresso",
+          "description": "Single shot of rich Italian espresso",
+          "price": 3.99,
+          "available": true,
+          "allergens": [],
+          "tags": ["vegan", "gluten-free"]
+        }
+      ]
+    }
+  ]
+}

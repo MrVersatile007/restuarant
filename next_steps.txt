@@ -1,0 +1,4 @@
+Audio pipeline test — test the full STT → LLM → TTS with a real WAV file
+WebSocket streaming — live conversation mode
+Fix the restaurant_id bug + harden the prompt
+Add a second restaurant profile to test multi-tenancy

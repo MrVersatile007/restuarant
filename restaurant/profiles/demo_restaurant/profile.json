@@ -1,0 +1,25 @@
+{
+  "restaurant_id": "demo_restaurant",
+  "name": "Bella Italia",
+  "cuisine": "Italian",
+  "address": "123 Main Street, New York, NY 10001",
+  "phone": "+1-212-555-0100",
+  "timezone": "America/New_York",
+  "hours": {
+    "monday":    { "open": "11:00", "close": "22:00" },
+    "tuesday":   { "open": "11:00", "close": "22:00" },
+    "wednesday": { "open": "11:00", "close": "22:00" },
+    "thursday":  { "open": "11:00", "close": "22:00" },
+    "friday":    { "open": "11:00", "close": "23:00" },
+    "saturday":  { "open": "10:00", "close": "23:00" },
+    "sunday":    { "open": "10:00", "close": "21:00" }
+  },
+  "agent_persona": {
+    "name": "Sofia",
+    "tone": "warm, cheerful, polite, professional",
+    "greeting": "Thank you for calling Bella Italia! This is Sofia, how can I make your day delicious?"
+  },
+  "contact_email": "orders@bellaitalia.com",
+  "currency": "USD",
+  "tax_rate": 0.08875
+}
